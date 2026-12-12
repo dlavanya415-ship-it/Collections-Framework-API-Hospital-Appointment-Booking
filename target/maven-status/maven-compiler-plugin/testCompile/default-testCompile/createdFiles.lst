@@ -1,0 +1,3 @@
+com/hospital/booking/repository/IndexedRepositoryTest.class
+com/hospital/booking/service/AppointmentBookingServiceAndConfigTest.class
+com/hospital/booking/observability/ConcurrencyAndObservabilityStressTest.class

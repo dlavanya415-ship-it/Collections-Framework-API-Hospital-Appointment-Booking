@@ -1,0 +1,40 @@
+hospitalName: "Meridian Medical Center"
+defaultPageSize: 25
+maxBatchSize: 250000
+maxAppointmentsPerDoctorPerDay: 24
+slotDurationMinutes: 30
+slotGranularityMinutes: 15
+enforceSlotConflictSet: true
+allowOverbooking: false
+enforceWorkingHours: true
+workingHoursStart: "07:00"
+workingHoursEnd: "20:00"
+benchmarkDatasetSize: 100000
+benchmarkLookupIterations: 10000
+urgentIncludeCompleted: false
+analyticsTopDoctorsLimit: 5
+analyticsParallelThreshold: 10000
+concurrencyStressThreads: 8
+concurrencyStressOpsPerThread: 2500
+healthMaxErrorRatePercent: 25.0
+healthMinFreeMemoryMb: 32
+
+urgentPriorityTiers:
+  - "EMERGENCY"
+  - "URGENT"
+
+supportedDepartments:
+  - "Cardiology"
+  - "Neurology"
+  - "Orthopedics"
+  - "Pediatrics"
+  - "Oncology"
+  - "Radiology"
+  - "Emergency"
+  - "Dermatology"
+
+priorityWeights:
+  EMERGENCY: 1
+  URGENT: 2
+  ROUTINE: 3
+  FOLLOW_UP: 4

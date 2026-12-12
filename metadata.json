@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Clinical Booking Engine",
+  "description": "High-throughput Hospital Appointment Booking System powered by a custom Java Collections IndexedRepository, externalized YAML configuration, and automated benchmark verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

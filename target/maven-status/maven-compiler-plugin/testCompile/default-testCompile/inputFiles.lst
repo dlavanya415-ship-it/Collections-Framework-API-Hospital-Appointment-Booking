@@ -1,0 +1,3 @@
+/app/applet/src/test/java/com/hospital/booking/observability/ConcurrencyAndObservabilityStressTest.java
+/app/applet/src/test/java/com/hospital/booking/repository/IndexedRepositoryTest.java
+/app/applet/src/test/java/com/hospital/booking/service/AppointmentBookingServiceAndConfigTest.java
